@@ -56,7 +56,7 @@ select = ["E", "F", "I001"]
 [dependency-groups]
 database = [
     "sqlalchemy>=2.0.52",
-    "sqlparse>=0.6.0",
+    "sqlparse>=0.6.1",
 ]
 django = [
     "django>=6.1",
